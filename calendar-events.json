@@ -1,12 +1,5 @@
 [
   {
-    "title": "Day 1",
-    "start": "2026-12-03",
-    "end": "2026-12-04",
-    "location": "",
-    "allDay": true
-  },
-  {
     "title": "Day 2",
     "start": "2026-12-04",
     "end": "2026-12-05",
@@ -290,6 +283,13 @@
     "title": "Schools Closed - MLK Jr. Day",
     "start": "2027-01-18",
     "end": "2027-01-19",
+    "location": "",
+    "allDay": true
+  },
+  {
+    "title": "Day 1",
+    "start": "2027-01-19",
+    "end": "2027-01-20",
     "location": "",
     "allDay": true
   }

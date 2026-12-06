@@ -1,12 +1,5 @@
 [
   {
-    "title": "Day 2",
-    "start": "2026-12-04",
-    "end": "2026-12-05",
-    "location": "",
-    "allDay": true
-  },
-  {
     "title": "Library is Closed",
     "start": "2026-12-07",
     "end": "2026-12-12",
@@ -283,6 +276,20 @@
     "title": "Day 1",
     "start": "2027-01-19",
     "end": "2027-01-20",
+    "location": "",
+    "allDay": true
+  },
+  {
+    "title": "Day 2",
+    "start": "2027-01-20",
+    "end": "2027-01-21",
+    "location": "",
+    "allDay": true
+  },
+  {
+    "title": "End of Q2",
+    "start": "2027-01-20",
+    "end": "2027-01-21",
     "location": "",
     "allDay": true
   }

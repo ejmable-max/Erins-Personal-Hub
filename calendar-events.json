@@ -98,16 +98,16 @@
     "allDay": true
   },
   {
-    "title": "Tardy Sweep",
+    "title": "FT: Engineering to HCMS",
     "start": "2026-12-11T10:00:00-05:00",
-    "end": "2026-12-11T10:15:00-05:00",
+    "end": "2026-12-11T13:00:00-05:00",
     "location": "",
     "allDay": false
   },
   {
-    "title": "FT: Engineering to HCMS",
+    "title": "Tardy Sweep",
     "start": "2026-12-11T10:00:00-05:00",
-    "end": "2026-12-11T13:00:00-05:00",
+    "end": "2026-12-11T10:15:00-05:00",
     "location": "",
     "allDay": false
   },
@@ -315,14 +315,14 @@
     "allDay": true
   },
   {
-    "title": "Day 2",
+    "title": "End of Q2",
     "start": "2027-01-20",
     "end": "2027-01-21",
     "location": "",
     "allDay": true
   },
   {
-    "title": "End of Q2",
+    "title": "Day 2",
     "start": "2027-01-20",
     "end": "2027-01-21",
     "location": "",
@@ -348,5 +348,12 @@
     "end": "2027-01-21T17:00:00-05:00",
     "location": "",
     "allDay": false
+  },
+  {
+    "title": "Day 2",
+    "start": "2027-01-22",
+    "end": "2027-01-23",
+    "location": "",
+    "allDay": true
   }
 ]

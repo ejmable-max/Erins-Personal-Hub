@@ -14,6 +14,13 @@
     "allDay": true
   },
   {
+    "title": "Tardy Sweep",
+    "start": "2026-12-07T14:25:00-05:00",
+    "end": "2026-12-07T14:40:00-05:00",
+    "location": "",
+    "allDay": false
+  },
+  {
     "title": "Day 2",
     "start": "2026-12-08",
     "end": "2026-12-09",
@@ -24,6 +31,13 @@
     "title": "FT: AP Government WTF (In-House)",
     "start": "2026-12-08T09:00:00-05:00",
     "end": "2026-12-08T13:00:00-05:00",
+    "location": "",
+    "allDay": false
+  },
+  {
+    "title": "Tardy Sweep",
+    "start": "2026-12-08T13:45:00-05:00",
+    "end": "2026-12-08T14:00:00-05:00",
     "location": "",
     "allDay": false
   },
@@ -40,6 +54,13 @@
     "end": "2026-12-10",
     "location": "",
     "allDay": true
+  },
+  {
+    "title": "Tardy Sweep",
+    "start": "2026-12-09T10:00:00-05:00",
+    "end": "2026-12-09T10:15:00-05:00",
+    "location": "",
+    "allDay": false
   },
   {
     "title": "Day 2",
@@ -77,6 +98,13 @@
     "allDay": true
   },
   {
+    "title": "Tardy Sweep",
+    "start": "2026-12-11T10:00:00-05:00",
+    "end": "2026-12-11T10:15:00-05:00",
+    "location": "",
+    "allDay": false
+  },
+  {
     "title": "FT: Engineering to HCMS",
     "start": "2026-12-11T10:00:00-05:00",
     "end": "2026-12-11T13:00:00-05:00",
@@ -87,6 +115,13 @@
     "title": "Fire Drill",
     "start": "2026-12-11T14:00:00-05:00",
     "end": "2026-12-11T14:15:00-05:00",
+    "location": "",
+    "allDay": false
+  },
+  {
+    "title": "Tardy Sweep",
+    "start": "2026-12-11T14:25:00-05:00",
+    "end": "2026-12-11T14:40:00-05:00",
     "location": "",
     "allDay": false
   },
@@ -306,5 +341,12 @@
     "end": "2027-01-22",
     "location": "",
     "allDay": true
+  },
+  {
+    "title": "Faculty Meeting",
+    "start": "2027-01-21T16:00:00-05:00",
+    "end": "2027-01-21T17:00:00-05:00",
+    "location": "",
+    "allDay": false
   }
 ]

@@ -7,13 +7,6 @@
     "allDay": true
   },
   {
-    "title": "Day 1",
-    "start": "2026-12-07",
-    "end": "2026-12-08",
-    "location": "",
-    "allDay": true
-  },
-  {
     "title": "Day 2",
     "start": "2026-12-08",
     "end": "2026-12-09",
@@ -73,7 +66,7 @@
     "title": "Faculty Meeting",
     "start": "2026-12-10T16:00:00-05:00",
     "end": "2026-12-10T17:00:00-05:00",
-    "location": "",
+    "location": "Auditorium",
     "allDay": false
   },
   {
@@ -94,13 +87,6 @@
     "title": "Tardy Sweep",
     "start": "2026-12-11T10:00:00-05:00",
     "end": "2026-12-11T10:15:00-05:00",
-    "location": "",
-    "allDay": false
-  },
-  {
-    "title": "FT: Engineering to HCMS",
-    "start": "2026-12-11T10:00:00-05:00",
-    "end": "2026-12-11T13:00:00-05:00",
     "location": "",
     "allDay": false
   },

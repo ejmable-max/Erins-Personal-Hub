@@ -7,20 +7,6 @@
     "allDay": true
   },
   {
-    "title": "Day 1",
-    "start": "2026-12-09",
-    "end": "2026-12-10",
-    "location": "",
-    "allDay": true
-  },
-  {
-    "title": "Homeroom: No Travel JSTEP",
-    "start": "2026-12-09",
-    "end": "2026-12-10",
-    "location": "",
-    "allDay": true
-  },
-  {
     "title": "Day 2",
     "start": "2026-12-10",
     "end": "2026-12-11",
@@ -304,6 +290,13 @@
     "title": "Day 2",
     "start": "2027-01-22",
     "end": "2027-01-23",
+    "location": "",
+    "allDay": true
+  },
+  {
+    "title": "Student Holiday - In-Person Clerical Day",
+    "start": "2027-01-25",
+    "end": "2027-01-26",
     "location": "",
     "allDay": true
   }

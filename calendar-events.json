@@ -243,5 +243,19 @@
     "end": "2027-01-28",
     "location": "",
     "allDay": true
+  },
+  {
+    "title": "Day 1",
+    "start": "2027-01-28",
+    "end": "2027-01-29",
+    "location": "",
+    "allDay": true
+  },
+  {
+    "title": "Math SOL Remediation",
+    "start": "2027-01-28",
+    "end": "2027-01-30",
+    "location": "",
+    "allDay": true
   }
 ]

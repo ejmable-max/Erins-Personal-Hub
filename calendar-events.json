@@ -21,11 +21,25 @@
     "allDay": false
   },
   {
+    "title": "Tardy Sweep",
+    "start": "2026-12-14T14:25:00-05:00",
+    "end": "2026-12-14T14:40:00-05:00",
+    "location": "",
+    "allDay": false
+  },
+  {
     "title": "Day 1",
     "start": "2026-12-15",
     "end": "2026-12-16",
     "location": "",
     "allDay": true
+  },
+  {
+    "title": "Tardy Sweep",
+    "start": "2026-12-15T10:00:00-05:00",
+    "end": "2026-12-15T10:15:00-05:00",
+    "location": "",
+    "allDay": false
   },
   {
     "title": "Seasonal Centerpiece Workshop",
@@ -49,11 +63,32 @@
     "allDay": false
   },
   {
+    "title": "Tardy Sweep",
+    "start": "2026-12-16T10:00:00-05:00",
+    "end": "2026-12-16T10:15:00-05:00",
+    "location": "",
+    "allDay": false
+  },
+  {
+    "title": "Tardy Sweep",
+    "start": "2026-12-16T14:25:00-05:00",
+    "end": "2026-12-16T14:40:00-05:00",
+    "location": "",
+    "allDay": false
+  },
+  {
     "title": "Day 1",
     "start": "2026-12-17",
     "end": "2026-12-18",
     "location": "",
     "allDay": true
+  },
+  {
+    "title": "Tardy Sweep",
+    "start": "2026-12-17T13:45:00-05:00",
+    "end": "2026-12-17T14:00:00-05:00",
+    "location": "",
+    "allDay": false
   },
   {
     "title": "Day 2",
@@ -66,6 +101,20 @@
     "title": "FT: Child Growth & Dev",
     "start": "2026-12-18T09:15:00-05:00",
     "end": "2026-12-18T12:15:00-05:00",
+    "location": "",
+    "allDay": false
+  },
+  {
+    "title": "Tardy Sweep",
+    "start": "2026-12-18T13:45:00-05:00",
+    "end": "2026-12-18T14:00:00-05:00",
+    "location": "",
+    "allDay": false
+  },
+  {
+    "title": "Tardy Sweep",
+    "start": "2026-12-18T14:25:00-05:00",
+    "end": "2026-12-18T14:40:00-05:00",
     "location": "",
     "allDay": false
   },
@@ -182,14 +231,14 @@
     "allDay": true
   },
   {
-    "title": "End of Q2",
+    "title": "Day 2",
     "start": "2027-01-20",
     "end": "2027-01-21",
     "location": "",
     "allDay": true
   },
   {
-    "title": "Day 2",
+    "title": "End of Q2",
     "start": "2027-01-20",
     "end": "2027-01-21",
     "location": "",

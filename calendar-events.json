@@ -14,13 +14,6 @@
     "allDay": true
   },
   {
-    "title": "Para Pro Testing",
-    "start": "2026-12-14T09:00:00-05:00",
-    "end": "2026-12-14T11:30:00-05:00",
-    "location": "Room 406",
-    "allDay": false
-  },
-  {
     "title": "Tardy Sweep",
     "start": "2026-12-14T14:25:00-05:00",
     "end": "2026-12-14T14:40:00-05:00",
@@ -33,6 +26,13 @@
     "end": "2026-12-16",
     "location": "",
     "allDay": true
+  },
+  {
+    "title": "Workkeys - Seniors ",
+    "start": "2026-12-15T09:30:00-05:00",
+    "end": "2026-12-15T12:30:00-05:00",
+    "location": "406",
+    "allDay": false
   },
   {
     "title": "Tardy Sweep",
@@ -231,14 +231,14 @@
     "allDay": true
   },
   {
-    "title": "Day 2",
+    "title": "End of Q2",
     "start": "2027-01-20",
     "end": "2027-01-21",
     "location": "",
     "allDay": true
   },
   {
-    "title": "End of Q2",
+    "title": "Day 2",
     "start": "2027-01-20",
     "end": "2027-01-21",
     "location": "",
@@ -303,6 +303,13 @@
   {
     "title": "Math SOL Remediation",
     "start": "2027-01-28",
+    "end": "2027-01-30",
+    "location": "",
+    "allDay": true
+  },
+  {
+    "title": "Day 2",
+    "start": "2027-01-29",
     "end": "2027-01-30",
     "location": "",
     "allDay": true

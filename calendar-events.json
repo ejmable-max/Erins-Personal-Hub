@@ -1,12 +1,5 @@
 [
   {
-    "title": "Day 2",
-    "start": "2026-12-16",
-    "end": "2026-12-17",
-    "location": "",
-    "allDay": true
-  },
-  {
     "title": "Day 1",
     "start": "2026-12-17",
     "end": "2026-12-18",
@@ -241,6 +234,13 @@
     "title": "Day 2",
     "start": "2027-01-29",
     "end": "2027-01-30",
+    "location": "",
+    "allDay": true
+  },
+  {
+    "title": "Day 1",
+    "start": "2027-02-01",
+    "end": "2027-02-02",
     "location": "",
     "allDay": true
   }

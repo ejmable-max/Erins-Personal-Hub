@@ -1,12 +1,5 @@
 [
   {
-    "title": "Day 2",
-    "start": "2026-12-18",
-    "end": "2026-12-19",
-    "location": "",
-    "allDay": true
-  },
-  {
     "title": "Schools Closed - Winter Break",
     "start": "2026-12-21",
     "end": "2026-12-26",
@@ -226,6 +219,20 @@
   {
     "title": "Math SOL Remediation ",
     "start": "2027-02-02",
+    "end": "2027-02-04",
+    "location": "",
+    "allDay": true
+  },
+  {
+    "title": "Day 1",
+    "start": "2027-02-03",
+    "end": "2027-02-04",
+    "location": "",
+    "allDay": true
+  },
+  {
+    "title": "Homeroom: No Travel JSTEP",
+    "start": "2027-02-03",
     "end": "2027-02-04",
     "location": "",
     "allDay": true

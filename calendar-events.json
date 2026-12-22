@@ -257,5 +257,12 @@
     "end": "2027-02-05",
     "location": "",
     "allDay": true
+  },
+  {
+    "title": "Day 1",
+    "start": "2027-02-05",
+    "end": "2027-02-06",
+    "location": "",
+    "allDay": true
   }
 ]

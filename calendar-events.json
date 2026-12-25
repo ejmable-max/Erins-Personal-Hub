@@ -271,5 +271,19 @@
     "end": "2027-02-05T16:00:00-05:00",
     "location": "Highland Springs High School (200 S Airport Dr, Highland Springs, VA 23075, United States)",
     "allDay": false
+  },
+  {
+    "title": "Day 2",
+    "start": "2027-02-08",
+    "end": "2027-02-09",
+    "location": "",
+    "allDay": true
+  },
+  {
+    "title": "Ramadan",
+    "start": "2027-02-08",
+    "end": "2027-03-10",
+    "location": "",
+    "allDay": true
   }
 ]

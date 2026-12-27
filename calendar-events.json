@@ -1,13 +1,6 @@
 [
   {
     "title": "Schools Closed - Winter Break",
-    "start": "2026-12-21",
-    "end": "2026-12-26",
-    "location": "",
-    "allDay": true
-  },
-  {
-    "title": "Schools Closed - Winter Break",
     "start": "2026-12-28",
     "end": "2027-01-02",
     "location": "",
@@ -304,6 +297,13 @@
     "title": "No JSTEP: Black History Month Assembly",
     "start": "2027-02-09",
     "end": "2027-02-10",
+    "location": "",
+    "allDay": true
+  },
+  {
+    "title": "Day 2",
+    "start": "2027-02-10",
+    "end": "2027-02-11",
     "location": "",
     "allDay": true
   }

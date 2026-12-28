@@ -306,5 +306,19 @@
     "end": "2027-02-11",
     "location": "",
     "allDay": true
+  },
+  {
+    "title": "Day 1",
+    "start": "2027-02-11",
+    "end": "2027-02-12",
+    "location": "",
+    "allDay": true
+  },
+  {
+    "title": "Math SOL Retake",
+    "start": "2027-02-11",
+    "end": "2027-02-12",
+    "location": "",
+    "allDay": true
   }
 ]

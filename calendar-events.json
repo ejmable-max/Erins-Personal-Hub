@@ -327,5 +327,12 @@
     "end": "2027-02-13",
     "location": "",
     "allDay": true
+  },
+  {
+    "title": "Schools & Central Offices Closed - Wellness Day",
+    "start": "2027-02-15",
+    "end": "2027-02-16",
+    "location": "",
+    "allDay": true
   }
 ]

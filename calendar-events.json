@@ -334,5 +334,19 @@
     "end": "2027-02-16",
     "location": "",
     "allDay": true
+  },
+  {
+    "title": "Student Holiday - Teacher PL",
+    "start": "2027-02-16",
+    "end": "2027-02-17",
+    "location": "",
+    "allDay": true
+  },
+  {
+    "title": "Parent-Teacher Conferences (Virtual, Time TBD)",
+    "start": "2027-02-16",
+    "end": "2027-02-17",
+    "location": "",
+    "allDay": true
   }
 ]
